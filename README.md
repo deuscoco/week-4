@@ -1,23 +1,17 @@
-# 📒 Buku Food Digital - Google Apps Script
-
-Selamat datang di repository proyek **Buku Food Digital**! Aplikasi web ini dibangun menggunakan Google Apps Script untuk mengelola dan menyajikan menu atau katalog makanan secara digital.
-
-## 🚀 Demo Langsung
-Anda dapat mencoba aplikasi langsung melalui tautan berikut:
-🔗 **[Kunjungi Buku Food Digital](https://script.google.com/macros/s/AKfycby-VMM_W6McRb_jk5Hm8cXNmI58bbfGvCv684u4ILl2NWtASySWItIktW7wJn2sJg1ofg/exec)**
-
-> **Catatan:** Tautan ini adalah web app yang di-deploy dari Google Apps Script. Performa dan tampilan dapat diakses melalui browser mana pun.
-
-## ⚙️ Fitur Utama
-*   Menampilkan daftar menu makanan/minuman.
-*   Pencarian atau filter kategori (jika ada).
-*   Dibangun dengan Google Apps Script sebagai backend.
-*   Antarmuka responsif (jika menggunakan HTML/CSS).
-
-## 🛠️ Teknologi yang Digunakan
-*   **Google Apps Script** - Logika backend dan deployment.
-*   **HTML, CSS, JavaScript** - Tampilan front-end.
-*   **Google Sheets** - Kemungkinan sebagai basis data (opsional, sebutkan jika benar).
-
-## 📬 Kontak
-Jika Anda memiliki pertanyaan atau masukan, jangan ragu untuk menghubungi saya melalui [GitHub Issues](link-ke-issues-anda) atau [email/akun sosial media Anda].
+# 📒 Digital Food Book - Google Apps Script
+Welcome to the **Digital Food Book** project repository! This web app was built using Google Apps Script to manage and present a food menu or catalog digitally.
+## 🚀 Live Demo
+You can try the app directly through the following link:
+🔗 **[Visit Digital Food Book](https://script.google.com/macros/s/AKfycby-VMM_W6McRb_jk5Hm8cXNmI58bbfGvCv684u4ILl2NWtASySWItIktW7wJn2sJg1ofg/exec)**
+> **Note:** This link is a web app deployed from Google Apps Script. It can be accessed and viewed through any browser.
+## ⚙️ Key Features
+*   Displays a list of food/drink menu items.
+*   Search or category filtering (if available).
+*   Built with Google Apps Script as the backend.
+*   Responsive interface (if using HTML/CSS).
+## 🛠️ Technologies Used
+*   **Google Apps Script** - Backend logic and deployment.
+*   **HTML, CSS, JavaScript** - Front-end display.
+*   **Google Sheets** - Possibly used as the database (optional, mention if accurate).
+## 📬 Contact
+If you have any questions or feedback, feel free to reach out via [GitHub Issues](link-to-your-issues) or [your email/social media account].
